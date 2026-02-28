@@ -1,0 +1,403 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #08124a;
+  font-family: 'Prompt', sans-serif;
+  color: white;
+}
+
+.section {
+  padding: 80px 10%;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 48px;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  padding: 10px 25px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  margin-right: 10px;
+}
+
+.btn-primary {
+  background: white;
+  color: #08124a;
+}
+
+.icon-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.about-image {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  /* จัดรูปให้อยู่กลาง */
+  padding: 0 40px;
+  /* เว้นขอบซ้าย-ขวา */
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 1200px;
+  /* จำกัดขนาดไม่ให้ใหญ่เกิน */
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+  transition: 0.4s ease;
+}
+
+.about-image img:hover {
+  transform: scale(1.03);
+}
+
+.skills-section {
+  padding: 100px 5%;
+  background: #0b1b5c;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* ===== SKILLS SECTION ===== */
+.skills-section {
+  background-color: #0b1d63;
+  padding: 100px 10%;
+  color: white;
+}
+
+.skills-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+/* ===== LEFT BOX ===== */
+.skills-left {
+  border: 3px solid #00bfff;
+  padding: 60px 40px;
+  min-width: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.skills-left h2 {
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* ===== RIGHT CONTENT ===== */
+.skills-right {
+  max-width: 600px;
+}
+
+.skills-right p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 40px;
+  color: #cfd8ff;
+}
+
+/* ===== SKILL PILLS ===== */
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.skill-pill {
+  padding: 10px 22px;
+  border: 1.5px solid #00bfff;
+  border-radius: 50px;
+  font-size: 14px;
+  letter-spacing: 1px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.skill-pill:hover {
+  background-color: #00bfff;
+  color: #0b1d63;
+}
+
+/* ===== EXPERIENCE SECTION ===== */
+.experience-section {
+  background-color: #07154a;
+  padding: 100px 10%;
+  color: white;
+}
+
+.experience-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.experience-title {
+  font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 60px;
+  text-align: center;
+  letter-spacing: 2px;
+}
+
+/* ===== TIMELINE ===== */
+.timeline {
+  position: relative;
+  margin-left: 20px;
+  border-left: 2px solid #00bfff;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 50px;
+  padding-left: 40px;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -11px;
+  top: 5px;
+  width: 18px;
+  height: 18px;
+  background-color: #00bfff;
+  border-radius: 50%;
+}
+
+.timeline-content {
+  background-color: #0b1d63;
+  padding: 25px 30px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.timeline-content:hover {
+  transform: translateY(-5px);
+}
+
+.timeline-year {
+  color: #00bfff;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.timeline-content h3 {
+  margin: 8px 0 5px;
+  font-size: 20px;
+}
+
+.timeline-content h4 {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #cfd8ff;
+}
+
+.timeline-content p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #dfe6ff;
+}
+/* ===== FOOTER ===== */
+.footer {
+  background-color: #050f3a;
+  padding: 60px 10%;
+  border-top: 2px solid #00bfff;
+  color: white;
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+
+/* ===== LINKS ===== */
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: #cfd8ff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #00bfff;
+}
+
+/* ===== SOCIAL ===== */
+.footer-social {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.icon-circle {
+  width: 40px;
+  height: 40px;
+  border: 1.5px solid #00bfff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.icon-circle:hover {
+  background-color: #00bfff;
+  color: #050f3a;
+}
+
+/* ===== COPYRIGHT ===== */
+.footer-copy {
+  font-size: 12px;
+  color: #aab4ff;
+}
+/* ===== EXPERIENCE SECTION ===== */
+.exp-section {
+  background-color: #0b1d63;
+  padding: 80px 5%;
+  border: 3px solid #00bfff;
+}
+
+.exp-container {
+  display: flex;
+  gap: 60px;
+}
+
+/* LEFT */
+.exp-left {
+  flex: 1;
+  border-right: 2px dashed #00bfff;
+  padding-right: 40px;
+}
+
+.exp-left h2 {
+  font-size: 48px;
+  font-weight: 800;
+  color: white;
+}
+
+/* RIGHT */
+.exp-right {
+  flex: 2;
+  color: white;
+}
+
+.exp-item {
+  padding: 20px 0;
+  border-bottom: none;
+}
+
+.exp-item:last-child {
+  border-bottom: none;
+}
+
+.exp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.exp-header h3 {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.exp-header span {
+  font-size: 14px;
+  color: #8fb3ff;
+}
+
+.exp-item p {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #cfd8ff;
+}
+/* ===== CAPABILITIES SECTION ===== */
+.cap-section {
+  background-color: #0b1d63;
+  padding: 100px 8%;
+  color: white;
+}
+
+.cap-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+/* LEFT */
+.cap-left {
+  flex: 1;
+}
+
+.cap-left h2 {
+  font-size: 48px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* RIGHT */
+.cap-right {
+  flex: 2;
+  max-width: 600px;
+}
+
+.cap-right p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #cfd8ff;
+  margin-bottom: 30px;
+}
+
+/* SKILL BUTTONS */
+.cap-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px 18px;
+}
+
+.cap-pill {
+  padding: 10px 22px;
+  border: 1.5px solid #4aa3ff;
+  border-radius: 50px;
+  font-size: 13px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.cap-pill:hover {
+  background-color: #4aa3ff;
+  color: #0b1d63;
+}
